@@ -1,0 +1,21 @@
+{
+  "name": "exer-api",
+  "version": "1.0.0",
+  "description": "API CRUD de produtos para exercicio pratico.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "api",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
